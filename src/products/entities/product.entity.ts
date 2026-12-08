@@ -55,6 +55,9 @@ export class Product {
   @Column({ type: 'uuid', nullable: true })
   supplierId: string;
 
+  @Column({ type: 'uuid', nullable: true })
+  authorId: string;
+
   @OneToMany('StockMovementItem', 'product')
   stockMovementItems: any[];
 
